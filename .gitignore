@@ -1,0 +1,33 @@
+# Generated build and test output
+/build/
+/out/
+*.apk
+*.idsig
+*.zip
+*.o
+*-test
+*.exe
+__pycache__/
+
+# Local Android tooling and signing material
+local.properties
+key.properties
+keystore.properties
+signing-password.txt
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+.env
+.env.*
+
+# Local editor files and diagnostic captures
+.idea/
+.vscode/
+*.log
+*.pcap
+*.pcapng
+.DS_Store
+Thumbs.db

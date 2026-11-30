@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.dagu.keymap"
+    android:versionCode="7" android:versionName="1.2.1">
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="34" />
+    <application android:label="原装键盘映射" android:allowBackup="false" android:extractNativeLibs="false"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="小米平板 5 Pro 12.4 原装键盘与蓝牙鼠标映射" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+        <meta-data android:name="xposedscope" android:resource="@array/module_scope" />
+        <provider android:name=".OptionsProvider" android:authorities="dev.dagu.keymap.settings"
+            android:directBootAware="true" android:exported="true" />
+        <activity android:name=".KeyTestActivity" android:exported="true" android:label="原装键盘映射"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|smallestScreenSize">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+    </application>
+</manifest>
